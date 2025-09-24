@@ -1,0 +1,50 @@
+.language-switcher {
+  .language-switch-btn {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 25px;
+    padding: 8px 16px;
+    color: white;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    backdrop-filter: blur(10px);
+
+    &:hover {
+      background: rgba(255, 255, 255, 0.2);
+      border-color: rgba(255, 255, 255, 0.3);
+      transform: translateY(-1px);
+    }
+
+    .language-icon {
+      font-size: 16px;
+    }
+
+    .language-text {
+      font-family: inherit;
+    }
+  }
+}
+
+// Header integration styles
+.cs_main_header_right .language-switcher {
+  margin-right: 15px;
+}
+
+// Dark theme support
+.language-switcher.dark-theme {
+  .language-switch-btn {
+    background: rgba(0, 0, 0, 0.1);
+    border-color: rgba(0, 0, 0, 0.2);
+    color: #333;
+
+    &:hover {
+      background: rgba(0, 0, 0, 0.2);
+      border-color: rgba(0, 0, 0, 0.3);
+    }
+  }
+}

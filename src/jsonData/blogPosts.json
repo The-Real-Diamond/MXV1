@@ -1,0 +1,401 @@
+[
+  {
+    "id": 1,
+    "blogId": 1,
+    "title": "Efficient Transport is Key to Success",
+    "date": "21 Aug 2024",
+    "author": "Admin",
+    "image": "/assets/img/blog/blog-single-main-img.jpg",
+    "content": [
+      {
+        "heading": "Understand Your Business Needs",
+        "text": "Before you start searching for a logistics partner, it's essential to have a clear understanding of your business's specific requirements..."
+      },
+      {
+        "heading": "Evaluate Industry Experience",
+        "text": "Experience matters in logistics. Look for a partner with a proven track record in your industry..."
+      },
+      {
+        "quote": "Reliability is a key factor when selecting a logistics partner. Late deliveries can damage your reputation and lead to lost sales."
+      },
+      {
+        "heading": "Prioritize Reliability and Timeliness",
+        "text": "Reliability is a key factor when selecting a logistics partner. Late deliveries can damage your reputation and lead to lost sales..."
+      }
+    ],
+    "images": [
+      "/assets/img/blog/blog-details-img.jpg",
+      "/assets/img/blog/blog-details-img2.jpg"
+    ],
+    "tags": ["Sustainability", "GlobalTrade"],
+    "categories": [
+      "Supply Chain Management",
+      "Transportation and Shipping",
+      "Technology in Logistics",
+      "Logistics Solutions",
+      "Warehousing and Distribution",
+      "Regulations and Compliance"
+    ],
+    "comments": [
+      {
+        "id": 1,
+        "name": "Alexander Bennett",
+        "avatar": "/assets/img/blog/avatar-comment-1.png",
+        "time": "3 Hours ago",
+        "text": "Lorem Ipsum established fact that a reader will be distracted by the readable content of a page when looking at its layout...",
+        "userType": "admin"
+      },
+      {
+        "id": 2,
+        "name": "Nathaniel Carter",
+        "avatar": "/assets/img/blog/avatar-comment-2.png",
+        "time": "3 Hours ago",
+        "text": "Lorem Ipsum established fact that a reader will be distracted by the readable content of a page when looking at its layout...",
+        "userType": "user"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "blogId": 2,
+    "title": "The Role of AI in Modern Logistics",
+    "date": "21 Aug 2024",
+    "author": "Admin",
+    "image": "/assets/img/blog/blog-single-main-img.jpg",
+    "content": [
+      {
+        "heading": "Understand Your Business Needs",
+        "text": "Before you start searching for a logistics partner, it's essential to have a clear understanding of your business's specific requirements..."
+      },
+      {
+        "heading": "Evaluate Industry Experience",
+        "text": "Experience matters in logistics. Look for a partner with a proven track record in your industry..."
+      },
+      {
+        "quote": "Reliability is a key factor when selecting a logistics partner. Late deliveries can damage your reputation and lead to lost sales."
+      },
+      {
+        "heading": "Prioritize Reliability and Timeliness",
+        "text": "Reliability is a key factor when selecting a logistics partner. Late deliveries can damage your reputation and lead to lost sales..."
+      }
+    ],
+    "images": [
+      "/assets/img/blog/blog-details-img.jpg",
+      "/assets/img/blog/blog-details-img2.jpg"
+    ],
+    "tags": ["Sustainability", "GlobalTrade"],
+    "categories": [
+      "Supply Chain Management",
+      "Transportation and Shipping",
+      "Technology in Logistics",
+      "Logistics Solutions",
+      "Warehousing and Distribution",
+      "Regulations and Compliance"
+    ],
+    "comments": [
+      {
+        "id": 1,
+        "name": "Alexander Bennett",
+        "avatar": "/assets/img/blog/avatar-comment-1.png",
+        "time": "3 Hours ago",
+        "text": "Lorem Ipsum established fact that a reader will be distracted by the readable content of a page when looking at its layout...",
+        "userType": "admin"
+      },
+      {
+        "id": 2,
+        "name": "Nathaniel Carter",
+        "avatar": "/assets/img/blog/avatar-comment-2.png",
+        "time": "3 Hours ago",
+        "text": "Lorem Ipsum established fact that a reader will be distracted by the readable content of a page when looking at its layout...",
+        "userType": "user"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "blogId": 3,
+    "title": "The Benefits of Real-Time Tracking",
+    "date": "21 Aug 2024",
+    "author": "Admin",
+    "image": "/assets/img/blog/blog-single-main-img.jpg",
+    "content": [
+      {
+        "heading": "Understand Your Business Needs",
+        "text": "Before you start searching for a logistics partner, it's essential to have a clear understanding of your business's specific requirements..."
+      },
+      {
+        "heading": "Evaluate Industry Experience",
+        "text": "Experience matters in logistics. Look for a partner with a proven track record in your industry..."
+      },
+      {
+        "quote": "Reliability is a key factor when selecting a logistics partner. Late deliveries can damage your reputation and lead to lost sales."
+      },
+      {
+        "heading": "Prioritize Reliability and Timeliness",
+        "text": "Reliability is a key factor when selecting a logistics partner. Late deliveries can damage your reputation and lead to lost sales..."
+      }
+    ],
+    "images": [
+      "/assets/img/blog/blog-details-img.jpg",
+      "/assets/img/blog/blog-details-img2.jpg"
+    ],
+    "tags": ["Sustainability", "GlobalTrade"],
+    "categories": [
+      "Supply Chain Management",
+      "Transportation and Shipping",
+      "Technology in Logistics",
+      "Logistics Solutions",
+      "Warehousing and Distribution",
+      "Regulations and Compliance"
+    ],
+    "comments": [
+      {
+        "id": 1,
+        "name": "Alexander Bennett",
+        "avatar": "/assets/img/blog/avatar-comment-1.png",
+        "time": "3 Hours ago",
+        "text": "Lorem Ipsum established fact that a reader will be distracted by the readable content of a page when looking at its layout...",
+        "userType": "admin"
+      },
+      {
+        "id": 2,
+        "name": "Nathaniel Carter",
+        "avatar": "/assets/img/blog/avatar-comment-2.png",
+        "time": "3 Hours ago",
+        "text": "Lorem Ipsum established fact that a reader will be distracted by the readable content of a page when looking at its layout...",
+        "userType": "user"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "blogId": 4,
+    "title": "Efficient Transport is Key to Success",
+    "date": "21 Aug 2024",
+    "author": "Admin",
+    "image": "/assets/img/blog/blog-single-main-img.jpg",
+    "content": [
+      {
+        "heading": "Understand Your Business Needs",
+        "text": "Before you start searching for a logistics partner, it's essential to have a clear understanding of your business's specific requirements..."
+      },
+      {
+        "heading": "Evaluate Industry Experience",
+        "text": "Experience matters in logistics. Look for a partner with a proven track record in your industry..."
+      },
+      {
+        "quote": "Reliability is a key factor when selecting a logistics partner. Late deliveries can damage your reputation and lead to lost sales."
+      },
+      {
+        "heading": "Prioritize Reliability and Timeliness",
+        "text": "Reliability is a key factor when selecting a logistics partner. Late deliveries can damage your reputation and lead to lost sales..."
+      }
+    ],
+    "images": [
+      "/assets/img/blog/blog-details-img.jpg",
+      "/assets/img/blog/blog-details-img2.jpg"
+    ],
+    "tags": ["Sustainability", "GlobalTrade"],
+    "categories": [
+      "Supply Chain Management",
+      "Transportation and Shipping",
+      "Technology in Logistics",
+      "Logistics Solutions",
+      "Warehousing and Distribution",
+      "Regulations and Compliance"
+    ],
+    "comments": [
+      {
+        "id": 1,
+        "name": "Alexander Bennett",
+        "avatar": "/assets/img/blog/avatar-comment-1.png",
+        "time": "3 Hours ago",
+        "text": "Lorem Ipsum established fact that a reader will be distracted by the readable content of a page when looking at its layout...",
+        "userType": "admin"
+      },
+      {
+        "id": 2,
+        "name": "Nathaniel Carter",
+        "avatar": "/assets/img/blog/avatar-comment-2.png",
+        "time": "3 Hours ago",
+        "text": "Lorem Ipsum established fact that a reader will be distracted by the readable content of a page when looking at its layout...",
+        "userType": "user"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "blogId": 5,
+    "title": "The Benefits of Real-Time Tracking in Logistics Operations",
+    "date": "21 Aug 2024",
+    "author": "Admin",
+    "image": "/assets/img/blog/blog-single-main-img.jpg",
+    "content": [
+      {
+        "heading": "Understand Your Business Needs",
+        "text": "Before you start searching for a logistics partner, it's essential to have a clear understanding of your business's specific requirements..."
+      },
+      {
+        "heading": "Evaluate Industry Experience",
+        "text": "Experience matters in logistics. Look for a partner with a proven track record in your industry..."
+      },
+      {
+        "quote": "Reliability is a key factor when selecting a logistics partner. Late deliveries can damage your reputation and lead to lost sales."
+      },
+      {
+        "heading": "Prioritize Reliability and Timeliness",
+        "text": "Reliability is a key factor when selecting a logistics partner. Late deliveries can damage your reputation and lead to lost sales..."
+      }
+    ],
+    "images": [
+      "/assets/img/blog/blog-details-img.jpg",
+      "/assets/img/blog/blog-details-img2.jpg"
+    ],
+    "tags": ["Sustainability", "GlobalTrade"],
+    "categories": [
+      "Supply Chain Management",
+      "Transportation and Shipping",
+      "Technology in Logistics",
+      "Logistics Solutions",
+      "Warehousing and Distribution",
+      "Regulations and Compliance"
+    ],
+    "comments": [
+      {
+        "id": 1,
+        "name": "Alexander Bennett",
+        "avatar": "/assets/img/blog/avatar-comment-1.png",
+        "time": "3 Hours ago",
+        "text": "Lorem Ipsum established fact that a reader will be distracted by the readable content of a page when looking at its layout...",
+        "userType": "admin"
+      },
+      {
+        "id": 2,
+        "name": "Nathaniel Carter",
+        "avatar": "/assets/img/blog/avatar-comment-2.png",
+        "time": "3 Hours ago",
+        "text": "Lorem Ipsum established fact that a reader will be distracted by the readable content of a page when looking at its layout...",
+        "userType": "user"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "blogId": 6,
+    "title": "Innovations in Last-Mile Delivery: What’s Next for the Industry?",
+    "date": "21 Aug 2024",
+    "author": "Admin",
+    "image": "/assets/img/blog/blog-single-main-img.jpg",
+    "content": [
+      {
+        "heading": "Understand Your Business Needs",
+        "text": "Before you start searching for a logistics partner, it's essential to have a clear understanding of your business's specific requirements..."
+      },
+      {
+        "heading": "Evaluate Industry Experience",
+        "text": "Experience matters in logistics. Look for a partner with a proven track record in your industry..."
+      },
+      {
+        "quote": "Reliability is a key factor when selecting a logistics partner. Late deliveries can damage your reputation and lead to lost sales."
+      },
+      {
+        "heading": "Prioritize Reliability and Timeliness",
+        "text": "Reliability is a key factor when selecting a logistics partner. Late deliveries can damage your reputation and lead to lost sales..."
+      }
+    ],
+    "images": [
+      "/assets/img/blog/blog-details-img.jpg",
+      "/assets/img/blog/blog-details-img2.jpg"
+    ],
+    "tags": ["Sustainability", "GlobalTrade"],
+    "categories": [
+      "Supply Chain Management",
+      "Transportation and Shipping",
+      "Technology in Logistics",
+      "Logistics Solutions",
+      "Warehousing and Distribution",
+      "Regulations and Compliance"
+    ],
+    "comments": [
+      {
+        "id": 1,
+        "name": "Alexander Bennett",
+        "avatar": "/assets/img/blog/avatar-comment-1.png",
+        "time": "3 Hours ago",
+        "text": "Lorem Ipsum established fact that a reader will be distracted by the readable content of a page when looking at its layout...",
+        "userType": "admin"
+      },
+      {
+        "id": 2,
+        "name": "Nathaniel Carter",
+        "avatar": "/assets/img/blog/avatar-comment-2.png",
+        "time": "3 Hours ago",
+        "text": "Lorem Ipsum established fact that a reader will be distracted by the readable content of a page when looking at its layout...",
+        "userType": "user"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "blogId": 4,
+    "title": "Egyptian Manufacturing: Gateway to African Markets",
+    "date": "15 Dec 2024",
+    "author": "MISREXPO Team",
+    "image": "/assets/img/blog/blog-single-main-img.jpg",
+    "content": [
+      {
+        "heading": "Strategic Location Advantage",
+        "text": "Egypt's unique geographical position connecting Africa, Asia, and Europe makes it an ideal manufacturing hub for businesses looking to expand into emerging markets..."
+      },
+      {
+        "heading": "Growing Manufacturing Sectors",
+        "text": "From textiles to chemicals, Egyptian manufacturers are gaining recognition for quality and competitive pricing across multiple industrial sectors..."
+      },
+      {
+        "quote": "MISREXPO bridges the gap between Egyptian manufacturers and global buyers, creating opportunities for sustainable business growth."
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "blogId": 5,
+    "title": "Virtual Exhibitions: The Future of B2B Trade",
+    "date": "10 Dec 2024",
+    "author": "MISREXPO Team",
+    "image": "/assets/img/blog/blog-single-main-img.jpg",
+    "content": [
+      {
+        "heading": "Digital Transformation in Trade",
+        "text": "Virtual exhibitions are revolutionizing how manufacturers showcase their products and connect with international buyers..."
+      },
+      {
+        "heading": "Cost-Effective Global Reach",
+        "text": "MISREXPO's virtual exhibition platform allows Egyptian manufacturers to reach global markets without the high costs of traditional trade shows..."
+      },
+      {
+        "quote": "Virtual exhibitions on MISREXPO have enabled our clients to increase their export reach by 200% while reducing marketing costs."
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "blogId": 6,
+    "title": "Success Stories: Egyptian Exporters Going Global",
+    "date": "05 Dec 2024",
+    "author": "MISREXPO Team",
+    "image": "/assets/img/blog/blog-single-main-img.jpg",
+    "content": [
+      {
+        "heading": "From Local to Global",
+        "text": "Discover how Egyptian manufacturers are using MISREXPO to expand their business across international markets and establish lasting partnerships..."
+      },
+      {
+        "heading": "Quality and Competitiveness",
+        "text": "Egyptian products are gaining recognition worldwide for their quality standards and competitive pricing in various industrial sectors..."
+      },
+      {
+        "quote": "Through MISREXPO, we connected with buyers from 15 countries and increased our export volume by 300% in just one year."
+      }
+    ]
+  }
+]

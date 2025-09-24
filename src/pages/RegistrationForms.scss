@@ -1,0 +1,423 @@
+.registration-form-section {
+  background: linear-gradient(135deg, #f8f9fa 0%, #ffffff 100%);
+  min-height: 100vh;
+  
+  .container {
+    position: relative;
+    z-index: 1;
+  }
+}
+
+// Progress Steps
+.progress-steps {
+  text-align: center;
+  
+  .steps-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 20px;
+    
+    .step {
+      position: relative;
+      display: flex;
+      align-items: center;
+      
+      .step-number {
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+        background: #E5E7EB;
+        color: #6B7280;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-weight: 600;
+        font-size: 14px;
+        transition: all 0.3s ease;
+        z-index: 2;
+        position: relative;
+      }
+      
+      .step-line {
+        width: 60px;
+        height: 2px;
+        background: #E5E7EB;
+        transition: all 0.3s ease;
+      }
+      
+      &.active {
+        .step-number {
+          background: linear-gradient(135deg, #0F4C75 0%, #3282B8 100%);
+          color: white;
+        }
+        
+        .step-line {
+          background: linear-gradient(135deg, #0F4C75 0%, #3282B8 100%);
+        }
+      }
+      
+      &.current {
+        .step-number {
+          background: linear-gradient(135deg, #DC2626 0%, #EF4444 100%);
+          color: white;
+          transform: scale(1.1);
+          box-shadow: 0 4px 15px rgba(220, 38, 38, 0.3);
+        }
+      }
+      
+      &:last-child .step-line {
+        display: none;
+      }
+    }
+  }
+  
+  .step-title {
+    h2 {
+      font-size: 1.75rem;
+      font-weight: 700;
+      color: #1F2937;
+      margin: 0 0 8px 0;
+    }
+    
+    p {
+      color: #6B7280;
+      margin: 0;
+      font-size: 1rem;
+    }
+  }
+}
+
+// Form Card
+.form-card {
+  background: white;
+  border-radius: 20px;
+  padding: 40px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+  border: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+// Form Sections
+.form-section {
+  margin-bottom: 40px;
+  
+  .section-title {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 1.375rem;
+    font-weight: 600;
+    color: #1F2937;
+    margin-bottom: 24px;
+    padding-bottom: 12px;
+    border-bottom: 2px solid #F3F4F6;
+    
+    i {
+      color: #DC2626;
+      font-size: 1.25rem;
+    }
+  }
+}
+
+// Form Groups
+.form-group {
+  margin-bottom: 20px;
+  
+  label {
+    display: block;
+    font-weight: 500;
+    color: #374151;
+    margin-bottom: 6px;
+    font-size: 14px;
+  }
+  
+  .form-control {
+    width: 100%;
+    padding: 12px 16px;
+    border: 2px solid #E5E7EB;
+    border-radius: 8px;
+    font-size: 15px;
+    transition: all 0.3s ease;
+    background: #FAFAFA;
+    
+    &:focus {
+      outline: none;
+      border-color: #0F4C75;
+      background: white;
+      box-shadow: 0 0 0 3px rgba(15, 76, 117, 0.1);
+    }
+    
+    &:invalid {
+      border-color: #DC2626;
+    }
+    
+    &[type="file"] {
+      padding: 8px 12px;
+      background: white;
+    }
+  }
+  
+  select.form-control {
+    background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3e%3cpolyline points='6,9 12,15 18,9'%3e%3c/polyline%3e%3c/svg%3e");
+    background-repeat: no-repeat;
+    background-position: right 12px center;
+    background-size: 16px;
+    padding-right: 40px;
+    appearance: none;
+  }
+  
+  textarea.form-control {
+    resize: vertical;
+    min-height: 80px;
+  }
+  
+  .form-text {
+    font-size: 12px;
+    color: #6B7280;
+    margin-top: 4px;
+  }
+}
+
+// Multi-select checkboxes
+.checkbox-group {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 12px;
+  margin-top: 8px;
+  
+  .checkbox-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 12px;
+    border: 1px solid #E5E7EB;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    
+    &:hover {
+      border-color: #0F4C75;
+      background: rgba(15, 76, 117, 0.05);
+    }
+    
+    input[type="checkbox"] {
+      margin: 0;
+      accent-color: #0F4C75;
+    }
+    
+    label {
+      margin: 0;
+      cursor: pointer;
+      font-size: 14px;
+    }
+  }
+}
+
+// Form Navigation
+.form-navigation {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 40px;
+  padding-top: 24px;
+  border-top: 2px solid #F3F4F6;
+  
+  .nav-spacer {
+    flex: 1;
+  }
+  
+  .btn {
+    padding: 12px 24px;
+    border-radius: 8px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: all 0.3s ease;
+    border: none;
+    cursor: pointer;
+    font-size: 15px;
+    
+    &.btn-primary {
+      background: linear-gradient(135deg, #0F4C75 0%, #3282B8 100%);
+      color: white;
+      
+      &:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 8px 25px rgba(15, 76, 117, 0.3);
+      }
+    }
+    
+    &.btn-secondary {
+      background: #F3F4F6;
+      color: #6B7280;
+      
+      &:hover {
+        background: #E5E7EB;
+        color: #374151;
+      }
+    }
+    
+    &.btn-success {
+      background: linear-gradient(135deg, #DC2626 0%, #EF4444 100%);
+      color: white;
+      
+      &:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 8px 25px rgba(220, 38, 38, 0.3);
+      }
+    }
+    
+    i {
+      font-size: 12px;
+    }
+  }
+}
+
+// File Upload Styling
+.file-upload-area {
+  border: 2px dashed #E5E7EB;
+  border-radius: 8px;
+  padding: 20px;
+  text-align: center;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  
+  &:hover {
+    border-color: #0F4C75;
+    background: rgba(15, 76, 117, 0.05);
+  }
+  
+  &.drag-over {
+    border-color: #DC2626;
+    background: rgba(220, 38, 38, 0.05);
+  }
+  
+  .upload-icon {
+    font-size: 2rem;
+    color: #6B7280;
+    margin-bottom: 8px;
+  }
+  
+  .upload-text {
+    color: #374151;
+    font-weight: 500;
+    margin-bottom: 4px;
+  }
+  
+  .upload-hint {
+    color: #6B7280;
+    font-size: 12px;
+  }
+}
+
+// Responsive Design
+@media (max-width: 768px) {
+  .form-card {
+    padding: 24px;
+    margin: 0 16px;
+  }
+  
+  .progress-steps {
+    .steps-container {
+      .step {
+        .step-number {
+          width: 32px;
+          height: 32px;
+          font-size: 12px;
+        }
+        
+        .step-line {
+          width: 40px;
+        }
+      }
+    }
+    
+    .step-title {
+      h2 {
+        font-size: 1.375rem;
+      }
+    }
+  }
+  
+  .form-section {
+    .section-title {
+      font-size: 1.25rem;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 8px;
+    }
+  }
+  
+  .form-navigation {
+    flex-direction: column;
+    gap: 16px;
+    
+    .nav-spacer {
+      display: none;
+    }
+    
+    .btn {
+      width: 100%;
+      justify-content: center;
+      order: 2;
+      
+      &.btn-secondary {
+        order: 1;
+      }
+    }
+  }
+  
+  .checkbox-group {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .progress-steps {
+    .steps-container {
+      .step {
+        .step-line {
+          width: 20px;
+        }
+      }
+    }
+  }
+  
+  .form-card {
+    padding: 20px;
+    border-radius: 12px;
+  }
+  
+  .form-group {
+    .form-control {
+      padding: 10px 12px;
+      font-size: 14px;
+    }
+  }
+}
+
+// RTL Support
+[dir="rtl"] {
+  .progress-steps .steps-container {
+    direction: ltr; // Keep progress steps LTR for better UX
+  }
+  
+  .form-section .section-title {
+    flex-direction: row-reverse;
+  }
+  
+  .form-navigation {
+    flex-direction: row-reverse;
+  }
+  
+  .checkbox-item {
+    flex-direction: row-reverse;
+  }
+  
+  select.form-control {
+    background-position: left 12px center;
+    padding-left: 40px;
+    padding-right: 12px;
+  }
+}

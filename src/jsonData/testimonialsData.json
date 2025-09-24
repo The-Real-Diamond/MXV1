@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "text": "MISREXPO connected us with reliable Egyptian suppliers for our packaging needs. The platform made it incredibly easy to find qualified manufacturers and establish direct business relationships.",
+    "name": "Ahmed Hassan",
+    "company": "Al-Mansour Industries",
+    "image": "/assets/img/testi-user01.jpg"
+  },
+  {
+    "id": 2,
+    "text": "As an international buyer, MISREXPO opened doors to high-quality Egyptian manufacturing. We found excellent textile suppliers and reduced our sourcing costs by 30%.",
+    "name": "Maria Rodriguez",
+    "company": "European Textiles Ltd",
+    "image": "/assets/img/testi-user02.jpg"
+  },
+  {
+    "id": 3,
+    "text": "The virtual exhibitions feature is game-changing! We showcased our furniture products to buyers across Africa and Europe, resulting in 5 new export contracts.",
+    "name": "Mohamed El-Sharif",
+    "company": "Cairo Furniture Co.",
+    "image": "/assets/img/testi-user03.jpg"
+  },
+  {
+    "id": 4,
+    "text": "MISREXPO's platform helped us discover Egyptian chemical manufacturers with excellent quality standards. The direct communication tools made negotiations smooth and efficient.",
+    "name": "Jennifer Thompson",
+    "company": "Global Chemical Solutions",
+    "image": "/assets/img/testi-user04.png"
+  }
+]

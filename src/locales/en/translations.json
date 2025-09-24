@@ -1,0 +1,259 @@
+{
+  "brand": {
+    "name": "MISREXPO",
+    "tagline": "Made in Egypt — for us & for the world"
+  },
+  "language": {
+    "label": "Language",
+    "en": "English",
+    "ar": "العربية"
+  },
+  "hero": {
+    "slides": [
+      {
+        "title": "Your Gateway to Egyptian Industry",
+        "subtitle": "A smart B2B platform that matches industrial requests with factory offers and opens African & European markets to Egyptian manufacturing.",
+        "button": "Explore Requests"
+      },
+      {
+        "title": "Made in Egypt — for us & for the world",
+        "subtitle": "Promote your products through tech‑powered listings, targeted campaigns, and immersive virtual exhibitions.",
+        "button": "Get Started"
+      },
+      {
+        "title": "Connecting Manufacturers with Buyers",
+        "subtitle": "A trusted place where international institutions and public/private buyers meet qualified Egyptian suppliers.",
+        "button": "Post an Offer"
+      }
+    ]
+  },
+  "about": {
+    "title": "Empowering Egyptian Manufacturing Globally",
+    "description": "MISREXPO is a digital industrial platform focused on trade enablement and industrial integration between Egypt and regional/global markets. We empower Egyptian factories to go global through an interactive environment that matches industrial requests from buyers with offers from factories and suppliers.",
+    "services": [
+      "Industrial Directory & Offers",
+      "Requests Board",
+      "Virtual Exhibitions",
+      "Marketing Campaigns",
+      "Sponsorships & Partnerships",
+      "Advanced Search"
+    ],
+    "button": "Learn More"
+  },
+  "services": {
+    "title": "What We Offer",
+    "subtitle": "",
+    "items": [
+      {
+        "title": "Industrial Directory",
+        "description": "Rich profiles, categories, and technical attachments for Egyptian manufacturers and suppliers."
+      },
+      {
+        "title": "Requests Board",
+        "description": "Publish procurement needs and receive matching offers from qualified suppliers."
+      },
+      {
+        "title": "Virtual Exhibitions",
+        "description": "Take part in immersive virtual industrial exhibitions with live meetings."
+      },
+      {
+        "title": "Marketing Solutions",
+        "description": "Paid placements and targeted campaigns for precise industrial marketing."
+      }
+    ]
+  },
+  "sectors": {
+    "title": "Industrial Sectors We Serve",
+    "items": [
+      "Building Materials",
+      "Chemicals",
+      "Packaging",
+      "Plastics & Rubber",
+      "Machinery & Equipment",
+      "Electrical & Electronics",
+      "Textiles & Apparel",
+      "Wood & Furniture",
+      "Auto Components",
+      "Food & Beverage"
+    ]
+  },
+  "howItWorks": {
+    "title": "How It Works",
+    "buyers": {
+      "title": "For Buyers",
+      "steps": [
+        "Sign up and publish your industrial request",
+        "Receive offers from qualified manufacturers",
+        "Compare and connect with suppliers"
+      ]
+    },
+    "suppliers": {
+      "title": "For Suppliers",
+      "steps": [
+        "Create your company profile",
+        "Upload products and offers",
+        "Promote via exhibitions and campaigns"
+      ]
+    }
+  },
+  "values": {
+    "title": "Our Core Values",
+    "items": [
+      {
+        "title": "Patriotism",
+        "description": "Confidence in Egyptian industry leadership"
+      },
+      {
+        "title": "Professionalism",
+        "description": "Quality service and data reliability"
+      },
+      {
+        "title": "Innovation",
+        "description": "AI and technology integration"
+      },
+      {
+        "title": "Transparency",
+        "description": "Clear, honest information"
+      }
+    ]
+  },
+  "contact": {
+    "title": "Get Started Today",
+    "description": "Join MISREXPO and expand your markets, boost your exports, and showcase Egyptian manufacturing quality.",
+    "buttons": {
+      "signup": "Sign Up Free",
+      "request": "Post a Request",
+      "factory": "Add a Factory"
+    }
+  },
+  "footer": {
+    "tagline": "Made in Egypt… for us & for the world"
+  },
+  "expertise": {
+    "items": [
+      {
+        "icon": "flaticon-shipping",
+        "title": "Manufacturing Hub",
+        "description": "Connect with Egyptian manufacturers across all industrial sectors with verified profiles and capabilities."
+      },
+      {
+        "icon": "flaticon-cargo-ship",
+        "title": "Export Gateway",
+        "description": "Open doors to African and European markets through our comprehensive trade facilitation platform."
+      },
+      {
+        "icon": "flaticon-airplane",
+        "title": "Digital Marketplace",
+        "description": "Smart B2B platform that matches industrial requests with qualified suppliers efficiently."
+      }
+    ]
+  },
+  "stats": {
+    "items": [
+      {
+        "value": "2500",
+        "suffix": "+",
+        "title": "Registered Manufacturers"
+      },
+      {
+        "value": "1200",
+        "suffix": "+",
+        "title": "Successful Connections"
+      },
+      {
+        "value": "50",
+        "suffix": "+",
+        "title": "Industrial Sectors"
+      },
+      {
+        "value": "98",
+        "suffix": "%",
+        "title": "Client Satisfaction"
+      }
+    ]
+  },
+  "portal": {
+    "joinButton": "Join Our Portal",
+    "getStarted": "Get Started",
+    "title": "Choose Your Role in Egyptian Industry",
+    "subtitle": "Select Your User Type",
+    "description": "Whether you're a manufacturer, buyer, service provider, or importer, MISREXPO has tailored solutions to help you succeed in the global marketplace.",
+    "benefits": "Key Benefits",
+    "joinAs": "Join as",
+    "learnMore": "Learn More",
+    "stillDeciding": "Still deciding which role fits you best?",
+    "contactHelp": "Our experts can help you choose the right path for your business goals.",
+    "scheduleDemo": "Schedule a Demo",
+    "contactSales": "Contact Sales",
+    "userTypes": [
+      {
+        "icon": "🏭",
+        "title": "Manufacturer",
+        "subtitle": "Egyptian industrial companies",
+        "features": [
+          "Create comprehensive company profile",
+          "Showcase products with detailed catalogs",
+          "Participate in virtual exhibitions",
+          "Access international buyer requests"
+        ],
+        "benefits": [
+          "Reach global markets efficiently",
+          "Reduce marketing costs with targeted campaigns",
+          "Build trust through verified profiles",
+          "Connect directly with serious buyers"
+        ]
+      },
+      {
+        "icon": "🛒",
+        "title": "Buyer",
+        "subtitle": "International procurement specialists",
+        "features": [
+          "Post detailed procurement requests",
+          "Access verified Egyptian suppliers database",
+          "Compare offers from multiple manufacturers",
+          "Direct communication with suppliers"
+        ],
+        "benefits": [
+          "Find reliable Egyptian suppliers quickly",
+          "Access competitive pricing",
+          "Ensure quality through verification system",
+          "Streamline procurement processes"
+        ]
+      },
+      {
+        "icon": "🔧",
+        "title": "Service Provider",
+        "subtitle": "Supporting business ecosystem",
+        "features": [
+          "List specialized industrial services",
+          "Connect with manufacturers and buyers",
+          "Offer consulting and support services",
+          "Build strategic partnerships"
+        ],
+        "benefits": [
+          "Expand service reach across industries",
+          "Connect with qualified prospects",
+          "Build reputation in industrial sector",
+          "Access growing Egyptian market"
+        ]
+      },
+      {
+        "icon": "📦",
+        "title": "Importer",
+        "subtitle": "Global trade facilitators",
+        "features": [
+          "Access Egyptian manufacturing directory",
+          "Discover new product categories",
+          "Establish long-term supplier relationships",
+          "Benefit from trade facilitation services"
+        ],
+        "benefits": [
+          "Diversify supplier base with Egyptian products",
+          "Access competitive manufacturing costs",
+          "Leverage Egypt's strategic location",
+          "Build sustainable trade partnerships"
+        ]
+      }
+    ]
+  }
+}

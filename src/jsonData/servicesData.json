@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "icon": "flaticon-supply-chain",
+    "title": "B2B Matching Platform",
+    "description": "AI-powered matching system connecting Egyptian manufacturers with global buyers and suppliers for optimal business partnerships."
+  },
+  {
+    "id": 2,
+    "icon": "flaticon-logistics",
+    "title": "Virtual Exhibitions",
+    "description": "Immersive digital trade shows showcasing Egyptian products to international markets without travel constraints."
+  },
+  {
+    "id": 3,
+    "icon": "flaticon-airplane",
+    "title": "Market Intelligence",
+    "description": "Comprehensive market insights, trends analysis, and competitive intelligence for informed business decisions."
+  },
+  {
+    "id": 4,
+    "icon": "flaticon-shipping",
+    "title": "Export Facilitation",
+    "description": "End-to-end support for Egyptian manufacturers to expand into African and European markets with compliance assistance."
+  },
+  {
+    "id": 5,
+    "icon": "flaticon-up-right-arrow",
+    "title": "Digital Catalog Management",
+    "description": "Professional product catalog creation and management with multi-language support and advanced search capabilities."
+  },
+  {
+    "id": 6,
+    "icon": "flaticon-verified",
+    "title": "Verification & Trust",
+    "description": "Comprehensive verification system ensuring quality suppliers and building trust between international trading partners."
+  }
+]

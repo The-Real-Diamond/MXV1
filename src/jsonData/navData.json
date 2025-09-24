@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Home",
+    "path": "/ocean-cargo?h=style3",
+    "subItems": []
+  },
+  {
+    "title": "About Us",
+    "path": "/about",
+    "subItems": []
+  },
+  {
+    "title": "Pricing",
+    "path": "/pricing",
+    "subItems": []
+  },
+  {
+    "title": "Services",
+    "path": "/services",
+    "subItems": []
+  },
+  {
+    "title": "Contact",
+    "path": "/contact-us",
+    "subItems": []
+  }
+]
